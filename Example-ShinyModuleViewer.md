@@ -2,7 +2,7 @@ For this example, you need to ensure you have the following R packages installed
 
 - ResultModelManager (`remotes::install_github('ohdsi/ResultModelManager')`)
 - OhdsiShinyModules (`remotes::install_github('ohdsi/OhdsiShinyModules', ref = 'shared_connection')`)
-- shinyModuleViewer (`remotes::install_github('ohdsi/shinyModuleViewer', ref = 'develop' )`)
+- shinyModuleViewer (`remotes::install_github('jreps/shinyModuleViewer', ref = 'develop' )`)
 - dplyr (`install.packages('dplyr')`)
 
 To create a shiny app containing one or more OhdsiShinyModules:
