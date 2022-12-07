@@ -68,7 +68,11 @@ connectionDetails <- DatabaseConnector::createConnectionDetails(
 # create a connection handler using the ResultModelManager package
 connection <- ResultModelManager::ConnectionHandler$new(connectionDetails)
 
-# now create the shiny app based on the config file and view the results
+# A. (for local shiny viewing) now create the shiny app based on the config file and view the results
 # based on the connection 
 shinyModuleViewer::viewShiny(config = config, connection = connection)
+
+# B. (for shiny servers) use
+shiny::shinyApp(shinyModuleViewer:::ui(config = config), shinyModuleViewer:::server(config = config, connection = connection))
+
 ``` 
